@@ -14,7 +14,7 @@ interface ProjectPageProps {
 }
 
 async function ProjectContent({ params }: { params: Promise<{ slug: string }> }) {
-    const { slug } = await params;
+    const { slug } = await params; // same as const slug = (await params).slug
     const project = getProjectBySlug(slug);
 
     if (!project) {
