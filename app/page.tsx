@@ -24,7 +24,7 @@ function LinkedinIcon({ className }: { className?: string }) {
 }
 
 const PROFILE = {
-  name: "Davit Lezhava",
+  name: "Davit Lezhavaaaaa",
   role: "Full Stack Web Developer, AI Engineer & Penetration Tester",
   availability: "Available for jobs only",
   avatar: "/avatar.jpg", 
